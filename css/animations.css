@@ -1,0 +1,423 @@
+/*====================================================
+                KEYFRAMES
+====================================================*/
+
+/* Floating animation */
+
+@keyframes float {
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* Fade Up */
+
+@keyframes fadeUp {
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Fade Left */
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* Fade Right */
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* Scale */
+
+@keyframes scaleUp{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* Pulse */
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* Rotate */
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* Glow */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 10px rgba(88,166,255,.2);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 35px rgba(88,166,255,.55);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 10px rgba(88,166,255,.2);
+
+    }
+
+}
+
+/*====================================================
+            DEFAULT ANIMATIONS
+====================================================*/
+
+.hero-content{
+
+    animation:fadeLeft 1s ease forwards;
+
+}
+
+.hero-image{
+
+    animation:fadeRight 1s ease forwards;
+
+}
+
+.section-title{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.image-box{
+
+    animation:float 5s ease-in-out infinite;
+
+}
+
+.blob{
+
+    animation:float 10s ease-in-out infinite;
+
+}
+
+.blob2{
+
+    animation-delay:2s;
+
+}
+
+.blob3{
+
+    animation-delay:4s;
+
+}
+
+/*====================================================
+                CARD EFFECTS
+====================================================*/
+
+.project-card:hover{
+
+    animation:pulse .4s;
+
+}
+
+.skill-card:hover{
+
+    animation:glow 1.5s infinite;
+
+}
+
+.info-card:hover{
+
+    animation:pulse .4s;
+
+}
+
+.service-card:hover{
+
+    animation:pulse .4s;
+
+}
+
+.certificate-card:hover{
+
+    animation:pulse .4s;
+
+}
+
+.profile-card:hover{
+
+    animation:pulse .4s;
+
+}
+
+.stat-card:hover{
+
+    animation:pulse .4s;
+
+}
+
+/*====================================================
+                BUTTON EFFECTS
+====================================================*/
+
+.btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.25);
+
+    transform:skewX(-25deg);
+
+    transition:.6s;
+
+}
+
+.btn:hover::before{
+
+    left:140%;
+
+}
+
+/*====================================================
+                SOCIAL ICONS
+====================================================*/
+
+.social-icons a:hover,
+
+.footer-social a:hover,
+
+.contact-social a:hover{
+
+    animation:pulse .5s;
+
+}
+
+/*====================================================
+                SCROLL REVEAL
+====================================================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:1s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*====================================================
+            HOVER TRANSITIONS
+====================================================*/
+
+.project-card,
+
+.skill-card,
+
+.info-card,
+
+.service-card,
+
+.certificate-card,
+
+.profile-card,
+
+.stat-card,
+
+.contact-form,
+
+.contact-info{
+
+    transition:.35s ease;
+
+}
+
+/*====================================================
+                TYPING CURSOR
+====================================================*/
+
+.typing-text{
+
+    display:inline-block;
+
+    border-right:3px solid var(--primary);
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        border-color:transparent;
+
+    }
+
+}
+
+/*====================================================
+                PROGRESS BAR
+====================================================*/
+
+#progress-bar{
+
+    transition:width .2s linear;
+
+}
+
+/*====================================================
+                BACK TO TOP
+====================================================*/
+
+#backToTop{
+
+    transition:.35s;
+
+}
+
+#backToTop:hover{
+
+    animation:pulse .5s;
+
+}

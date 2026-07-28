@@ -1,0 +1,381 @@
+/*====================================================
+                LARGE LAPTOPS
+====================================================*/
+
+@media (max-width:1200px){
+
+    .container{
+
+        width:92%;
+
+    }
+
+    .hero h1{
+
+        font-size:4rem;
+
+    }
+
+}
+
+/*====================================================
+                    TABLETS
+====================================================*/
+
+@media (max-width:992px){
+
+    section{
+
+        padding:80px 0;
+
+    }
+
+    .hero-container,
+
+    .about-container,
+
+    .github-container,
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+
+    }
+
+    .hero{
+
+        padding-top:120px;
+
+        text-align:center;
+
+    }
+
+    .hero-description{
+
+        margin:0 auto 35px;
+
+    }
+
+    .hero-buttons,
+
+    .social-icons{
+
+        justify-content:center;
+
+    }
+
+    .image-box{
+
+        width:340px;
+
+        height:340px;
+
+    }
+
+    .timeline::before{
+
+        left:12px;
+
+    }
+
+    .timeline-item{
+
+        padding-left:45px;
+
+    }
+
+    .timeline-dot{
+
+        left:2px;
+
+    }
+
+}
+
+/*====================================================
+                MOBILE MENU
+====================================================*/
+
+@media (max-width:768px){
+
+    .navbar{
+
+        height:75px;
+
+    }
+
+    .hamburger{
+
+        display:block;
+
+        z-index:1001;
+
+    }
+
+    .nav-links{
+
+        position:fixed;
+
+        top:75px;
+
+        right:-100%;
+
+        width:270px;
+
+        height:calc(100vh - 75px);
+
+        background:var(--bg-secondary);
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        align-items:center;
+
+        padding-top:40px;
+
+        gap:30px;
+
+        transition:.4s;
+
+        border-left:1px solid var(--border-color);
+
+    }
+
+    .nav-links.active{
+
+        right:0;
+
+    }
+
+    .hero h1{
+
+        font-size:3rem;
+
+    }
+
+    .hero h2{
+
+        font-size:1.4rem;
+
+    }
+
+    .hero-description{
+
+        font-size:.95rem;
+
+    }
+
+    .image-box{
+
+        width:280px;
+
+        height:280px;
+
+    }
+
+    .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+    .about-card,
+
+    .contact-info,
+
+    .contact-form{
+
+        padding:30px;
+
+    }
+
+    .project-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn-small{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+}
+
+/*====================================================
+                    SMALL MOBILE
+====================================================*/
+
+@media (max-width:576px){
+
+    .container{
+
+        width:94%;
+
+    }
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+        padding-top:120px;
+
+        padding-bottom:70px;
+
+    }
+
+    .hero h1{
+
+        font-size:2.5rem;
+
+    }
+
+    .hero h2{
+
+        font-size:1.2rem;
+
+    }
+
+    .typing-text{
+
+        font-size:1rem;
+
+        white-space:normal;
+
+        border:none;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .image-box{
+
+        width:230px;
+
+        height:230px;
+
+    }
+
+    .projects-grid,
+
+    .skills-grid,
+
+    .services-grid,
+
+    .profiles-grid,
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-item{
+
+        gap:15px;
+
+    }
+
+    .contact-item i{
+
+        width:45px;
+
+        height:45px;
+
+        font-size:1rem;
+
+    }
+
+    #backToTop{
+
+        width:45px;
+
+        height:45px;
+
+        right:15px;
+
+        bottom:15px;
+
+    }
+
+}
+
+/*====================================================
+                EXTRA SMALL DEVICES
+====================================================*/
+
+@media (max-width:380px){
+
+    .hero h1{
+
+        font-size:2.1rem;
+
+    }
+
+    .hero h2{
+
+        font-size:1rem;
+
+    }
+
+    .hero-description{
+
+        font-size:.9rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.7rem;
+
+    }
+
+    .about-card h3{
+
+        font-size:1.6rem;
+
+    }
+
+    .image-box{
+
+        width:190px;
+
+        height:190px;
+
+    }
+
+    .footer-logo{
+
+        font-size:1.6rem;
+
+    }
+
+}
